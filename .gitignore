@@ -1,0 +1,8 @@
+# Environment variables
+.env
+.env.*
+ref.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
